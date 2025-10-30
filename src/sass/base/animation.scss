@@ -1,0 +1,20 @@
+@keyframes slideIn {
+  100% {
+    transform: translateX(0%);
+  }
+  0% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes moveAndRotate {
+  0% {
+    transform: translateX(0%) rotate(0deg);
+  }
+  50% {
+    transform: translateX(-100%) rotate(180deg);
+  }
+  100% {
+    transform: translateX(0%) rotate(360deg);
+  }
+}

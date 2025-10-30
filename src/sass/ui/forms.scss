@@ -1,0 +1,11 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.just-validate-error-field {
+  border: none;
+  outline: 1px solid $ui-error;
+}
+
+.data-just-validate-fallback-disabled {
+  border: none;
+  outline: 1px solid $ui-error;
+}
